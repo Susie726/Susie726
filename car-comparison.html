@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>车系PK对比卡片</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- PK对比卡片 -->
+        <div class="pk-card">
+            <div class="card-header">
+                <h2>车系对比</h2>
+            </div>
+
+            <div class="comparison-container">
+                <!-- 左侧车辆 -->
+                <div class="car-item">
+                    <div class="car-image">
+                        <img src="https://via.placeholder.com/300x200/4A90E2/ffffff?text=理想L6" alt="理想L6">
+                    </div>
+                    <h3 class="car-name">理想L6</h3>
+                    <div class="car-price">24.98-27.98万</div>
+
+                    <!-- 懂车分 - 突出显示 -->
+                    <div class="score-highlight">
+                        <div class="score-label">懂车分</div>
+                        <div class="score-value">4.52</div>
+                        <div class="score-badge">真实车主评分</div>
+                    </div>
+                </div>
+
+                <!-- VS标识 -->
+                <div class="vs-divider">
+                    <span class="vs-text">VS</span>
+                </div>
+
+                <!-- 右侧车辆 -->
+                <div class="car-item">
+                    <div class="car-image">
+                        <img src="https://via.placeholder.com/300x200/E94B3C/ffffff?text=特斯拉Model+Y" alt="特斯拉Model Y">
+                    </div>
+                    <h3 class="car-name">特斯拉Model Y</h3>
+                    <div class="car-price">26.39-35.49万</div>
+
+                    <!-- 懂车分 - 突出显示 -->
+                    <div class="score-highlight">
+                        <div class="score-label">懂车分</div>
+                        <div class="score-value">4.28</div>
+                        <div class="score-badge">真实车主评分</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 查看详细对比按钮 -->
+            <div class="action-button">
+                <button class="btn-detail">查看详细对比 →</button>
+            </div>
+        </div>
+
+        <!-- 懂车分维度解释 -->
+        <div class="dimensions-section">
+            <h3 class="section-title">懂车分维度解析</h3>
+            <div class="dimensions-grid">
+                <!-- 价格与性价比 -->
+                <div class="dimension-card">
+                    <div class="dimension-header">
+                        <span class="dimension-icon">💰</span>
+                        <h4>价格与性价比</h4>
+                    </div>
+                    <p class="dimension-desc">
+                        <strong>理想L6</strong>以更低价格提供高阶配置，性价比优势显著；<strong>Model Y</strong>品牌溢价更高，但基础配置（如仿皮座椅、无空气悬架）较弱。
+                    </p>
+                </div>
+
+                <!-- 空间与舒适性 -->
+                <div class="dimension-card">
+                    <div class="dimension-header">
+                        <span class="dimension-icon">🪑</span>
+                        <h4>空间与舒适性</h4>
+                    </div>
+                    <p class="dimension-desc">
+                        <strong>理想L6</strong>空间更大、座椅更舒适，适合家庭长途出行；<strong>Model Y</strong>后备箱扩展性更优，但乘坐舒适性较弱。
+                    </p>
+                </div>
+
+                <!-- 智能与科技 -->
+                <div class="dimension-card">
+                    <div class="dimension-header">
+                        <span class="dimension-icon">🤖</span>
+                        <h4>智能与科技</h4>
+                    </div>
+                    <p class="dimension-desc">
+                        <strong>理想L6</strong>智能配置全面领先，激光雷达 + 大模型实现高阶辅助驾驶；<strong>Model Y</strong>依赖 FSD 但本土化不足，且需额外付费。
+                    </p>
+                </div>
+
+                <!-- 底盘与操控 -->
+                <div class="dimension-card">
+                    <div class="dimension-header">
+                        <span class="dimension-icon">🏎️</span>
+                        <h4>底盘与操控</h4>
+                    </div>
+                    <p class="dimension-desc">
+                        <strong>理想L6</strong>通过空气悬架和 CDC 实现"魔毯"滤震，更适合追求平稳的用户；<strong>Model Y</strong>操控更凌厉，适合偏好驾驶乐趣的群体。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页面底部说明 -->
+        <div class="footer-note">
+            <p>* 懂车分由懂车帝真实车主评分，数据真实可靠</p>
+        </div>
+    </div>
+</body>
+</html>
