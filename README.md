@@ -1,84 +1,82 @@
-# Hi, I'm Susie 👋
+# Susie
 
-AI 产品经理 / AI Product Manager  
-Focused on turning model capability into usable, controllable product capability.
-专注于把模型能力落成真正可用、可控的产品能力。
+_AI Product Manager_  
+Designing AI products that feel thoughtful, useful, and controllable.
 
----
+打造真正可用、可控，也更接近人本体验的 AI 产品。
 
-## About Me | 关于我
+<br>
 
-- AI 产品经理 / AI Product Manager
-- 关注 LLM 产品、策略产品与 AI 应用落地  
-  Focused on LLM products, strategy products, and applied AI systems
-- 擅长把复杂模型能力转化为真实工作流中的产品价值  
-  Interested in translating advanced model capability into practical product value
-- 可中英文工作与沟通  
-  Comfortable working in both Chinese and English
+## About
 
----
+I work at the intersection of **AI capability**, **product thinking**, and **real-world usability**.
 
-## Areas I Work On | 我关注的方向
+I care less about whether a model is impressive in isolation, and more about whether it can become something people can actually trust, use, and return to.
 
-- 大语言模型应用 / Large language model applications
-- RAG 系统 / RAG systems
-- 多 Agent 工作流 / Multi-agent workflows
-- 多模态产品设计 / Multimodal product design
-- Prompt Engineering
-- 微调与评测 / Fine-tuning and evaluation
-- AI 产品策略与交付 / AI product strategy and delivery
+我长期关注的，不只是模型“能做什么”，而是它能不能被打磨成一个**稳定、清晰、有边界感**的产品体验。
 
----
+That usually leads me to questions like:
 
-## How I Think | 我怎么理解 AI 产品
+- How do we make advanced capability feel simple?
+- How do we turn intelligence into workflow?
+- How do we design AI products that are powerful, but still calm and understandable?
 
-I care about the gap between **what a model can do** and **what a product can reliably deliver**.
+<br>
 
-我很关注：
-**模型“能做到什么”**，和**产品“能稳定交付什么”**之间的差距。
+## What I Work On
 
-That usually means thinking about / 这通常意味着要同时考虑：
+- Large language model products / 大语言模型产品
+- RAG systems / RAG 系统
+- Multi-agent workflows / 多 Agent 工作流
+- Multimodal product design / 多模态产品设计
+- Prompt engineering / Prompt 工程
+- Fine-tuning & evaluation / 微调与评测
+- AI strategy and product delivery / AI 产品策略与落地
 
-- controllability / 可控性
-- evaluation / 评测
-- user experience / 用户体验
-- workflow design / 工作流设计
-- risk boundaries / 风险边界
-- turning complex capability into real-world usefulness / 把复杂能力变成真实世界里的可用价值
+<br>
 
----
+## How I Think
 
-## Communication Style | 我的表达方式
+Good AI products are not just about capability.
+They are about **judgment**.
 
-- Structured and practical / 结构化、务实
-- Prefer clear logic over jargon / 重逻辑，轻空话
-- Explain technical ideas in human language / 喜欢把技术问题讲成人话
-- Use frameworks when helpful, especially for interviews and project storytelling  
-  会在合适的时候用结构化框架，尤其是项目表达和面试叙述
+- what to expose
+- what to hide
+- what to automate
+- what to keep human
+- where to optimize
+- where to slow down
 
----
+我喜欢那种看起来很轻，但背后其实想得很深的产品。  
+Clear, quiet, precise.
 
-## Current Interests | 最近在关注
+That is usually the standard I aim for.
+
+<br>
+
+## Working Style
+
+Structured, but not rigid.  
+Technical, but human.  
+Practical, but still sensitive to taste.
+
+我喜欢把复杂问题讲清楚，把抽象能力落到真实场景里。  
+也相信真正好的产品表达，不需要堆太多术语。
+
+<br>
+
+## Current Interests
 
 - AI-native product design
-- agent workflows and orchestration
-- evaluation-driven product iteration
+- agent orchestration
+- evaluation-driven iteration
 - turning research capability into production value
+- designing calmer and more legible AI experiences
 
-对应中文：
-- AI Native 产品设计
-- Agent 工作流与调度
-- 以评测驱动的产品迭代
-- 把研究能力转成生产价值
+<br>
 
----
+## Elsewhere
 
-## Find My Work | 看看我的项目
+The best way to know what I'm working on is still through the repositories below.
 
-- GitHub projects: explore the repositories below  
-- 欢迎直接看下面的仓库，那里比“自我介绍”更能说明我在做什么
-
----
-
-If you're building thoughtful AI products, we'll probably have something to talk about.  
-如果你也在认真做 AI 产品，我们大概会有很多可以聊的。
+如果你也在认真做 AI 产品、Agent、工作流，或者产品化这件事本身，欢迎来看看。
